@@ -1,0 +1,39 @@
+
+<div class="main">
+
+
+  <div class="employee-list">
+    <div class="header">Employee List</div>
+
+    <table>
+    <thead>
+        <tr>
+          <th>Sr No</th>
+          <th>Name</th>
+          <th>Contact No</th>
+          <th>Email-Id</th>
+          <!-- <th colspan="2">Actions</th> -->
+        </tr>
+      </thead>
+
+          <tbody>
+        @for (item of employeeList; track $index) {
+          <tr>
+            <th>{{ $index + 1 }}</th>
+            <th>{{ item.name }}</th>
+            <th>{{ item.contactNo }}</th>
+            <th>{{ item.emailId }}</th>
+           
+          </tr>
+        }
+      </tbody>
+
+      
+    
+    </table>
+
+
+  </div>
+
+</div>
+

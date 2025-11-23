@@ -1,0 +1,74 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #000; /* black outer margins like screenshot */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 500px;
+    height: 100vh;
+    background: #1D9BA4; /* teal color */
+    color: white;
+    padding: 25px 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+/* Sidebar links */
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+/* Search section */
+.search-box {
+    margin-top: 20px;
+}
+
+.search-box input {
+    width: 120px;
+    padding: 7px;
+    border: none;
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 7px 12px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Content area */
+.content {
+    margin-left: 260px;
+    padding: 30px;
+    background: white;
+    height: 100vh;
+}
+
+/* Blue highlighted box */
+.tag {
+    background: #2D7CE3;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 15px;
+}
